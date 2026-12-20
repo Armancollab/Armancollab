@@ -1,133 +1,34 @@
-![](https://komarev.com/ghpvc/?username=Armancollab\&color=blueviolet)
+<p align="center">
+  <img src="./assets/ItachiUchiha.gif" alt="Itachi Uchiha" width="500" />
+</p>
 
-# /home/arman
+```cpp
+#include <array>
+#include <string_view>
 
-```bash
-$ whoami
+struct Arman {
+    static constexpr std::string_view os   = "Linux";
+    static constexpr std::string_view fuel = "Monster Energy";
 
-Arman
-Developer
-Builder of questionable side projects
-Consumer of unreasonable amounts of Monster Energy
+    static constexpr std::array<std::string_view, 4> languages{
+        "Python", "TypeScript", "JavaScript", "C++ (loading...)"
+    };
+
+    static constexpr std::array<std::string_view, 6> interests{
+        "AI agents", "Machine learning", "Cybersecurity",
+        "Linux", "Automation", "Reverse engineering"
+    };
+
+    static constexpr std::string_view philosophy =
+        "Build first. Optimize later.";
+
+    void run() const {
+        build();
+        break_things();
+        fix_things();
+        ship_it();
+    }
+
+    // sleep() is currently unavailable
+};
 ```
-
----
-
-### Current Status
-
-```yaml
-focus:
-  - AI Agents
-  - Machine Learning
-  - Offensive Security
-  - Systems Programming
-
-state:
-  battery: 12%
-  monster_energy: required
-  sleep: unavailable
-```
-
----
-
-### What You'll Find Here
-
-Most repositories start as:
-
-"this could be useful"
-
-and end as one of:
-
-* a working product
-* a research experiment
-* an abandoned prototype
-* a terrible idea that somehow works
-
----
-
-### Character Build
-
-```python
-class Arman:
-
-    languages = [
-        "Python",
-        "TypeScript",
-        "JavaScript",
-        "C++ (loading...)"
-    ]
-
-    interests = [
-        "AI",
-        "Machine Learning",
-        "Cybersecurity",
-        "Linux",
-        "Automation",
-        "Building Things"
-    ]
-
-    operating_system = "Linux"
-
-    energy_source = "Monster Energy"
-
-    philosophy = (
-        "Build first. Optimize later."
-    )
-```
-
----
-
-### Side Quests
-
-```txt
-[✓] Build web apps
-[✓] Break things
-[✓] Fix things
-[✓] Train models
-[✓] Stay awake at 3AM debugging
-
-[ ] Finish every unfinished project
-```
-
----
-
-### Uchiha Alignment
-
-```txt
-Naruto:  persistence
-Sasuke:  obsession with improvement
-Itachi:  overthinking architecture
-
-Result:
-mostly functional
-```
-
----
-
-### Currently Exploring
-
-* AI Agents
-* Local LLMs
-* Machine Learning
-* Malware Analysis
-* Detection Engineering
-* Offensive Security Research
-* Windows Internals
-* Reverse Engineering
-
----
-
-### Machine Stats
-
-```bash
-OS        : Linux
-Editor    : VS Code
-Shell     : bash
-Language  : Python
-Fuel      : Monster Energy
-Theme     : Dark
-```
-
----
-
-> "A machine is just a puzzle that hasn't been understood yet."
